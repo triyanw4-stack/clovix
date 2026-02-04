@@ -1,5 +1,5 @@
 
-  # Desain interaktif hero section
+  # CLOVIX HOMEPAGE
 
   This is a code bundle for Desain interaktif hero section. The original project is available at https://www.figma.com/design/fJoj3rs6UUQ9sMkMVWoG3a/Desain-interaktif-hero-section.
 
